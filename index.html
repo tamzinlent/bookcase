@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A 3D bookcase where the characters live inside the books." />
+    <title>The bookcase · Tamzin Lent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="home">
+      <div id="fullw" class="rw r-cs">
+        <section class="cs on" id="bookcase">
+          <canvas class="csb" aria-hidden="true"></canvas>
+          <h2>The bookcase, 2022</h2>
+          <div class="mbw">
+            <div class="wyt one">
+              <figure>
+                <img
+                  src="assets/bookcase.jpg"
+                  alt="A wooden bookcase full of novels on a green flowered wall"
+                  loading="lazy"
+                  draggable="false"
+                />
+              </figure>
+            </div>
+          </div>
+          <div class="csw">
+            <div class="bkw">
+              <picture
+                ><source media="(max-width:760px)" srcset="assets/bookcase-s.jpg" />
+                <img
+                  src="assets/bookcase.jpg"
+                  loading="lazy"
+                  alt="A wooden bookcase full of novels on a green flowered wall, under a brass lamp" /></picture
+              ><canvas
+                id="bkv"
+                role="img"
+                aria-label="A 3D bookcase. Tap a bright book to take it down and open it"
+              ></canvas>
+            </div>
+            <div class="bkbar" id="bkbar"></div>
+            <p class="vh" role="status" id="bksaid"></p>
+          </div>
+          <div class="cst">
+            <small>Digital art</small>
+            <p class="big">
+              My design for the next sculpture is a bookcase where the books open onto little
+              worlds, and the characters get on with their lives in there like Tamagotchis. Take
+              down one of the bright ones.
+            </p>
+            <button type="button" class="pill csf" data-full="bookcase">
+              <span class="nm">Open it full screen</span><span class="mb">Open the bookcase</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+    <script src="vendor/three.min.js"></script>
+    <script src="js/bookcase.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
